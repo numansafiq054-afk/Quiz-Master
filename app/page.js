@@ -4,64 +4,69 @@ import { useState } from "react";
 
 const questions = [
   {
-    category: "Geography",
-    prompt: <>Which is the largest ocean on Earth?</>,
-    options: ["Atlantic Ocean", "Indian Ocean", "Pacific Ocean", "Arctic Ocean"],
-    answer: 2,
-  },
-  {
     category: "Science",
-    prompt: <>What is the chemical symbol for gold?</>,
-    options: ["Ag", "Au", "Go", "Gd"],
+    prompt: <>Which gas do plants absorb during photosynthesis?</>,
+    options: ["Oxygen", "Carbon dioxide", "Nitrogen", "Hydrogen"],
     answer: 1,
   },
   {
-    category: "Literature",
-    prompt: <>Who wrote the novel <em>Frankenstein</em>?</>,
-    options: ["Mary Shelley", "Jane Austen", "Virginia Woolf", "Emily Brontë"],
+    category: "Maths",
+    prompt: <>What is 12 × 8?</>,
+    options: ["86", "96", "108", "92"],
+    answer: 1,
+  },
+  {
+    category: "Computer Science",
+    prompt: <>Which data structure follows the FIFO (first in, first out) rule?</>,
+    options: ["Stack", "Queue", "Tree", "Graph"],
+    answer: 1,
+  },
+  {
+    category: "Python",
+    prompt: <>What does <code>len([3, 7, 9])</code> return?</>,
+    options: ["2", "3", "9", "An error"],
+    answer: 1,
+  },
+  {
+    category: "Science",
+    prompt: <>What is the smallest unit of an element that keeps its chemical properties?</>,
+    options: ["Atom", "Cell", "Molecule", "Proton"],
     answer: 0,
   },
   {
-    category: "Nature",
-    prompt: <>What is the fastest land animal?</>,
-    options: ["Lion", "Pronghorn", "Cheetah", "Greyhound"],
-    answer: 2,
-  },
-  {
-    category: "Art",
-    prompt: <>Which artist painted <em>The Starry Night</em>?</>,
-    options: ["Claude Monet", "Pablo Picasso", "Salvador Dalí", "Vincent van Gogh"],
-    answer: 3,
-  },
-  {
-    category: "Space",
-    prompt: <>Which planet is known as the Red Planet?</>,
-    options: ["Venus", "Mars", "Jupiter", "Mercury"],
+    category: "Maths",
+    prompt: <>What is the sum of the interior angles of a triangle?</>,
+    options: ["90°", "180°", "270°", "360°"],
     answer: 1,
   },
   {
-    category: "Food",
-    prompt: <>Sushi traditionally comes from which country?</>,
-    options: ["Thailand", "South Korea", "Japan", "Vietnam"],
-    answer: 2,
-  },
-  {
-    category: "Science",
-    prompt: <>What is the largest organ in the human body?</>,
-    options: ["The liver", "The skin", "The lungs", "The brain"],
+    category: "Computer Science",
+    prompt: <>What is the decimal value of the binary number <code>1010</code>?</>,
+    options: ["8", "10", "12", "14"],
     answer: 1,
   },
   {
-    category: "Music",
-    prompt: <>How many keys does a standard modern piano have?</>,
-    options: ["66", "76", "88", "96"],
+    category: "Python",
+    prompt: <>What data type does <code>{"{ \"name\": \"Ada\" }"}</code> create?</>,
+    options: ["List", "Tuple", "Dictionary", "Set"],
     answer: 2,
   },
   {
-    category: "Nature",
-    prompt: <>What is the only mammal capable of true flight?</>,
-    options: ["Flying squirrel", "Sugar glider", "Colugo", "Bat"],
-    answer: 3,
+    category: "Maths",
+    prompt: <>What is the square root of 144?</>,
+    options: ["10", "11", "12", "14"],
+    answer: 2,
+  },
+  {
+    category: "Computer Science",
+    prompt: <>What does HTML stand for?</>,
+    options: [
+      "HyperText Markup Language",
+      "HighText Machine Language",
+      "Hyperlink Text Management Language",
+      "Home Tool Markup Language",
+    ],
+    answer: 0,
   },
 ];
 
@@ -150,8 +155,8 @@ export default function Home() {
                   good on <span>you.</span>
                 </h1>
                 <p className="intro">
-                  Ten questions, four choices each, and a little bit of everything.
-                  No pressure—just see what you know.
+                  Ten questions across Science, Maths, Computer Science, and Python.
+                  Four choices each—just see what you know.
                 </p>
                 <div className="quiz-details">
                   <div className="detail-item">
